@@ -1,7 +1,43 @@
 // 核心配置：只要 id 中包含 "标题" 二字，就会被判定为标题行，支持随语言一键切换
 // { id: "标题1-第15课", th: "บทที่ 15 (泰文标题示范)", zh: "第十五课 (中文标题示范)" }, 
 const sentences = [
-	    { id: 37, th: "ตอนนี้กี่โมง", zh: "现在几点？" },
+            { id: 1, th: "สวัสดี", zh: "你好，" },
+	    { id: 2, th: "สบายดีไหม", zh: "你好吗？" },
+            { id: 3, th: "สบายดี", zh: "我很好，" },
+            { id: 4, th: "ฉันก็สบายดี", zh: "我也很好，" },
+            { id: 5, th: "อรุณสวัสดิ์", zh: "你早，" },
+            { id: 6, th: "คุณสุขภาพดีไหม", zh: "你身体好吗？" },
+            { id: 7, th: "ขอบคุณ", zh: "谢谢，" },
+            { id: 8, th: "ไปก่อนนะแล้วพบกันใหม่", zh: "再见，" },
+            { id: 9, th: "คุณงานยุ่งไหม", zh: "你工作忙吗？" },
+            { id: 10, th: "ยุ่งมาก แล้วคุณล่ะ", zh: "很忙，你呢？" },
+            { id: 11, th: "ฉันไม่ค่อยยุ่ง", zh: "我不太忙，" },
+            { id: 12, th: "พ่อแม่คุณสุขภาพดีไหม", zh: "你爸爸妈妈身体好吗？" },
+            { id: 13, th: "ฉันชื่อหม่าลี่ค่ะ", zh: "我叫玛丽，" },
+            { id: 14, th: "ยินดีที่ได้รู้จัก", zh: "认识你我很高兴，" },
+            { id: 15, th: "คุณแซ่อะไร", zh: "您贵姓？" },
+            { id: 16, th: "คุณชื่ออะไร", zh: "你叫什么名字？" },
+            { id: 17, th: "เขาแซ่อะไร", zh: "他姓什么？" },
+            { id: 18, th: "เขาไม่ใช่อาจารย์ เขาเป็นนักเรียน", zh: "他不是老师，他是学生" },
+            { id: 19, th: "เขาเป็นใคร", zh: "他是谁？" },
+            { id: 20, th: "ผมขอแนะนำหน่อย", zh: "我介绍一下，" },
+            { id: 21, th: "คุณจะไปไหน", zh: "你去哪？" },
+            { id: 22, th: "อาจารย์จางอยู่บ้านไหม", zh: "张老师在家吗？" },
+            { id: 23, th: "ฉันเป็นลูกศิษย์ของอาจารย์จาง", zh: "我是张老师的学生，" },
+            { id: 24, th: "เชิญเข้ามา", zh: "请进，" },
+            { id: 25, th: "วันนี้วันที่เท่าไร", zh: "今天几号？" },
+            { id: 26, th: "วันนี้วันที่ 8", zh: "今天8号，" },
+            { id: 27, th: "วันนี้ไม่ใช่วันพฤหัส เมื่อวานวันพฤหัส", zh: "今天不是星期四，昨天星期四，" },
+            { id: 28, th: "ตอนเย็นคุณจะทำอะไร", zh: "晚上你做什么？" },
+            { id: 29, th: "วันเกิดคุณ วันที่เท่าไรเดือนอะไร", zh: "你的生日是几月几号？" },
+            { id: 30, th: "พวกเราไปบ้านเขาตอนเช้า ดีไหม", zh: "我们上午去他家好吗？" },
+            { id: 31, th: "ครอบครัวคุณมีกี่คน", zh: "你家有几口人？" },
+            { id: 32, th: "แม่คุณทำงานอะไร", zh: "你妈妈做什么工作？" },
+            { id: 33, th: "เขาทำงานที่มหาวิทยาลัย", zh: "她在大学工作，" },
+            { id: 34, th: "ครอบครัวฉันมีพ่อแม่ และน้องชายอีก 1 คน", zh: "我家有爸爸、妈妈和一个弟弟，" },
+            { id: 35, th: "พี่ชายแต่งงานแล้ว", zh: "哥哥结婚了，" },
+            { id: 36, th: "พวกเขายังไม่มีลูก", zh: "他们没有孩子，" },
+            { id: 37, th: "ตอนนี้กี่โมง", zh: "现在几点？" },
             { id: 38, th: "ตอนนี้ 7 โมง 25 นาที", zh: "现在七点二十五分，" },
             { id: 39, th: "คุณไปเรียนกี่โมง", zh: "你几点上课？" },
             { id: 40, th: "ไปตอน 7 โมง 45", zh: "差一刻八点去，" },
@@ -16,7 +52,17 @@ const sentences = [
             { id: 49, th: "ยินดีคุณไปเที่ยวนะ", zh: "欢迎你去玩，" },
             { id: 50, th: "เขาไปบ่อย", zh: "她常去，" },
             { id: 51, th: "พวกเราไปด้วยกันเถอะ", zh: "我们一起去吧，" },
-            { id: 52, th: "ถ้าอย่างนั้นดีมากๆเลย", zh: "那太好了，" }
+            { id: 52, th: "ถ้าอย่างนั้นดีมากๆเลย", zh: "那太好了，" },
+            { id: 53, th: "ตึก 8 อยู่ข้างที่ทำการไปรษณีย์", zh: "八号楼在邮局旁边，" },
+            { id: 54, th: "ไปตึก 8 ไปอย่างไร", zh: "去八号楼怎么走？" },
+            { id: 55, th: "ตึกนั้นก็คือตึก 8", zh: "那个楼就是八号楼，" },
+            { id: 56, th: "ขอถามหน่อย ที่ทำการไปรษณีย์อยู่ที่ไหนครับ", zh: "请问，邮局在哪儿？" },
+            { id: 57, th: "เดินตรงไป ข้างหน้าก็จะเป็นที่ทำการไปรษณีย์แล้ว", zh: "往前走就是邮局，" },
+            { id: 58, th: "ที่ทำการไปรษณีย์ ห่างไกลจากที่นี่ไหม", zh: "邮局离这远不远？" },
+            { id: 59, th: "ห้างสรรพสินค้าอยู่ที่ไหน", zh: "百货大楼在什么地方？" },
+            { id: 60, th: "ขึ้นรถที่ไหน", zh: "在哪儿坐车？" }
+
+            
 ];
 
 let learnedSentences = new Set();
@@ -45,7 +91,7 @@ const ui = {
 // 初始化 LIFF 与页面组件
 async function init() {
     try {
-        await liff.init({ liffId: "2009077149-TmSHxUzU" });
+        await liff.init({ liffId: "2009077149-Wj2RLvwY" });
         if (liff.isLoggedIn()) {
             const profile = await liff.getProfile();
             userProfile.name = profile.displayName;
@@ -211,12 +257,18 @@ function updateScore(shouldPlaySound = true) {
     }
 }
 
-// 展现通关喜报弹窗
+// 【修复：时间格式两位数补零】展现通关喜报弹窗
 function showCongrats() {
     winAudio.play().catch(() => {});
     const now = new Date();
-    document.getElementById('displayTime').textContent = `${now.getFullYear()}年${now.getMonth()+1}月${now.getDate()}日 ${now.getHours()}:${now.getMinutes()}`;
-    document.getElementById('userName').textContent = userProfile.name;
+    
+    // 给小时和分钟强行补零，例如把 15:5 规范为 15:05
+    const hours = String(now.getHours()).padStart(2, '0');
+    const minutes = String(now.getMinutes()).padStart(2, '0');
+    document.getElementById('displayTime').textContent = `${now.getFullYear()}年${now.getMonth()+1}月${now.getDate()}日 ${hours}:${minutes}`;
+    
+    // 动态渲染用户信息
+    document.getElementById('userName').textContent = userProfile.name || "同学";
     document.getElementById('userImg').src = userProfile.avatar || 'images/default-avatar.jpg';
     document.getElementById('congrats-overlay').style.display = 'flex';
 }
